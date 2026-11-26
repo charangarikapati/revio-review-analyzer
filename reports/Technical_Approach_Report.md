@@ -1,7 +1,9 @@
 ---
 title: "Technical Approach Report: Revio Review Analyzer PoC"
-subtitle: "DRAFT for review. Charan Garikapati"
+subtitle: "AI/ML Engineer Intern assessment submission"
 ---
+
+**Garikapati Charandeep** | +91 80748 22651 | charandeepgarikapati@gmail.com
 
 ## 1. Problem and scope
 Input: a CSV of reviews (`text`, optional `id`, `location`, `rating`). Output per review: overall sentiment, per-aspect sentiment, crisis flags, a "needs human" decision and a safe draft reply.

@@ -1,7 +1,9 @@
 ---
 title: "AI Opportunity Report: Cynbit Technologies"
-subtitle: "DRAFT for review. Prepared by Charan Garikapati, AI/ML Engineer Intern application"
+subtitle: "AI/ML Engineer Intern assessment submission"
 ---
+
+**Garikapati Charandeep** | +91 80748 22651 | charandeepgarikapati@gmail.com
 
 ## 1. Summary
 Cynbit is a Jaipur company that sells AI automation and software services and runs three own products: Cynbit Studio, TenantEase and Revio. Each product already promises AI, but the public pages describe features, not depth. I looked at where AI would add the most value for the least risk and picked **Revio**, the AI reputation hub: turning raw customer reviews into aspect-level sentiment, a crisis flag and a safe draft reply. I built a working proof of concept for it. On a small hand-labelled set it gets about 80% overall sentiment accuracy on unseen reviews and flags legal, health and viral-risk reviews reliably on obvious cases.
