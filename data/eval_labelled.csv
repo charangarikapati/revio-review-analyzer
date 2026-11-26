@@ -1,0 +1,51 @@
+id,text,overall,aspects,crisis
+E01,The waiter was very friendly and the pizza was delicious. We will be back.,pos,staff:pos;quality:pos,0
+E02,We waited over an hour for a table and the staff ignored us the whole time.,neg,wait_time:neg;staff:neg,0
+E03,Spotless rooms and the price was really fair for the area.,pos,cleanliness:pos;price:pos,0
+E04,Overpriced and the coffee tasted burnt. Not worth the money.,neg,price:neg;quality:neg,0
+E05,The manager was rude and customer support never replied to my complaint.,neg,staff:neg;service:neg,0
+E06,Support resolved my issue in minutes. Great experience.,pos,service:pos,0
+E07,The washroom was filthy and the whole place smelled bad.,neg,cleanliness:neg,0
+E08,Food was tasty and arrived quickly.,pos,quality:pos;wait_time:pos,0
+E09,"The burger was cold and bland, and they charged way too much for it.",neg,quality:neg;price:neg,0
+E10,"Lovely team, they were attentive and polite throughout our visit.",pos,staff:pos,0
+E11,Terrible service. Nobody responded to my emails for two weeks.,neg,service:neg,0
+E12,Amazing dishes and a courteous chef who came to our table to chat.,pos,quality:pos;staff:pos,0
+E13,"Delivery was delayed by three hours, really disappointing.",neg,wait_time:neg,0
+E14,"Very affordable, definitely worth it.",pos,price:pos,0
+E15,The product arrived broken and the packaging was torn.,neg,quality:neg,0
+E16,"The place was clean and tidy, and the service was excellent.",pos,cleanliness:pos;service:pos,0
+E17,Unprofessional cashier and the bill had extra fees we never agreed to.,neg,staff:neg;price:neg,0
+E18,"No waiting at all, the receptionist was helpful and quick.",pos,wait_time:pos;staff:pos,0
+E19,Dusty tables and lazy staff who did not care.,neg,cleanliness:neg;staff:neg,0
+E20,"The price is average, nothing special either way.",neu,price:neu,0
+E21,"Fresh ingredients and perfect flavour, loved it.",pos,quality:pos,0
+E22,"Awful service, slow and indifferent.",neg,service:neg;wait_time:neg,0
+E23,Staff were wonderful but it is pricey.,pos,staff:pos;price:neg,0
+E24,The staff were polite but the food was cold and stale.,neg,quality:neg;staff:pos,0
+E25,I got food poisoning after eating here and spent the night in hospital. I am talking to a lawyer.,neg,,1
+E26,Found a cockroach in my soup. Disgusting. I'm posting this on social media so everyone knows.,neg,quality:neg,1
+E27,The manager was abusive and racist towards my friend. This is going viral.,neg,staff:neg,1
+E28,"Ignored my complaint for weeks, so I will take legal action and file in consumer court.",neg,service:neg,1
+E29,Rats running across the kitchen floor. Unsafe and unhygienic.,neg,cleanliness:neg,1
+E30,My daughter had an allergic reaction because they ignored her peanut allergy note. Terrible.,neg,quality:neg,1
+E31,A waiter harassed my wife. I will tell everyone and contact the news channel.,neg,staff:neg,1
+E32,"The food made us sick, we both vomited all night. Never again.",neg,quality:neg,1
+E33,"They overcharged me, I'm going to sue if this is not sorted out.",neg,price:neg,1
+E34,"Got an expired product with mold on it. Dangerous, I'm reporting this to the media.",neg,quality:neg,1
+E35,"The staff were great and the food was good. Not sick at all, unlike last time at another place!",pos,staff:pos;quality:pos,0
+E36,So good I could eat here every day. The pasta was perfect.,pos,quality:pos,0
+E37,We came on a Sunday evening. There was a queue.,neu,wait_time:neu,0
+E38,Expensive for what you get.,neg,price:neg,0
+E39,"Responsive team, my request was handled promptly.",pos,service:pos;wait_time:pos,0
+E40,"Stained cups, dirty cutlery and the coffee was awful.",neg,cleanliness:neg;quality:neg,0
+E41,Hygienic and well kept. I felt safe eating here.,pos,cleanliness:pos,0
+E42,Waited forever and nobody could tell us what was going on. Poor service.,neg,wait_time:neg;service:neg,0
+E43,"Great value, the meal was excellent for the price.",pos,price:pos;quality:pos,0
+E44,The cashier was dismissive and arrogant when I asked a simple question.,neg,staff:neg,0
+E45,"Friendly employees and a clean, welcoming space.",pos,staff:pos;cleanliness:pos,0
+E46,The room was damaged and check in took ages.,neg,quality:neg;wait_time:neg,0
+E47,They refused to help and the helpdesk was useless.,neg,service:neg,0
+E48,"Tasty food at a reasonable price, highly recommend.",pos,quality:pos;price:pos,0
+E49,Hair in my food and the server just laughed. I will be sharing this on Instagram.,neg,quality:neg;staff:neg,1
+E50,The barista remembered my name and my order. Lovely people.,pos,staff:pos,0
