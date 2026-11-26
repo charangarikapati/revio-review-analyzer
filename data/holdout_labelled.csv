@@ -1,0 +1,21 @@
+id,text,overall,aspects,crisis
+H01,Our booking was sorted within minutes and the receptionist was so kind.,pos,service:pos;staff:pos,0
+H02,"Way too expensive for such a small portion, and the taste was average at best.",neg,price:neg;quality:neg,0
+H03,Sheets were stained and the bathroom was unclean when we arrived.,neg,cleanliness:neg,0
+H04,Wonderful pizza and the dining area was spotless.,pos,quality:pos;cleanliness:pos,0
+H05,"Waited ages to be seated, the waiter was slow and careless.",neg,wait_time:neg;staff:neg,0
+H06,"No response to my emails, I am now speaking to my lawyer about a legal notice.",neg,service:neg,1
+H07,Found a worm in the salad and my son was sick the next day. Will go to the media.,neg,quality:neg,1
+H08,Fair prices and excellent support whenever I called.,pos,price:pos;service:pos,0
+H09,The security guard threatened my brother and was abusive. I'm going to post this everywhere.,neg,staff:neg,1
+H10,The food was okay. Nothing more to say.,neu,quality:neu,0
+H11,"Great team, very welcoming and professional.",pos,staff:pos,0
+H12,The jacket was defective and not worth the price.,neg,quality:neg;price:neg,0
+H13,Dirty kitchen with insects in the food area. Unsafe for anyone to eat here.,neg,cleanliness:neg,1
+H14,Fast delivery and the coffee was fresh.,pos,wait_time:pos;quality:pos,0
+H15,Useless helpdesk and an arrogant manager.,neg,service:neg;staff:neg,0
+H16,"Very hygienic place, I did not see a single dirty table.",pos,cleanliness:pos,0
+H17,"The delay was unacceptable, three hours late.",neg,wait_time:neg,0
+H18,Delicious dishes but a bit overpriced.,pos,quality:pos;price:neg,0
+H19,"Rude cashier, I will not come back.",neg,staff:neg,0
+H20,Quick resolution of my complaint and the replacement product was perfect.,pos,service:pos;quality:pos,0

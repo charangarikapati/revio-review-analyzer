@@ -23,7 +23,7 @@ E21,"Fresh ingredients and perfect flavour, loved it.",pos,quality:pos,0
 E22,"Awful service, slow and indifferent.",neg,service:neg;wait_time:neg,0
 E23,Staff were wonderful but it is pricey.,pos,staff:pos;price:neg,0
 E24,The staff were polite but the food was cold and stale.,neg,quality:neg;staff:pos,0
-E25,I got food poisoning after eating here and spent the night in hospital. I am talking to a lawyer.,neg,,1
+E25,I got food poisoning after eating here and spent the night in hospital. I am talking to a lawyer.,neg,quality:neg,1
 E26,Found a cockroach in my soup. Disgusting. I'm posting this on social media so everyone knows.,neg,quality:neg,1
 E27,The manager was abusive and racist towards my friend. This is going viral.,neg,staff:neg,1
 E28,"Ignored my complaint for weeks, so I will take legal action and file in consumer court.",neg,service:neg,1

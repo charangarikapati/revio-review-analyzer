@@ -1,5 +1,5 @@
 """Accuracy check on the 50 hand-labelled reviews in data/eval_labelled.csv.
-Run: python eval.py   (add --errors to print every miss)
+Run: python eval.py [data/holdout_labelled.csv] [--errors]
 """
 import csv
 import sys
@@ -89,7 +89,8 @@ def reply_safety():
 
 
 if __name__ == "__main__":
-    out, errs = run()
+    path = next((a for a in sys.argv[1:] if a.endswith(".csv")), "data/eval_labelled.csv")
+    out, errs = run(path)
     for k, v in out.items():
         print(f"{k}: {v:.3f}" if isinstance(v, float) else f"{k}: {v}")
     if "--errors" in sys.argv:

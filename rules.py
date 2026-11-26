@@ -6,11 +6,11 @@ crisis detection and the reply filter, so the guardrails do not depend on the mo
 import re
 
 ASPECTS = {
-    "service": ["service", "support", "helpdesk", "resolved", "resolution", "response", "responded", "replied", "customer care", "complaint"],
-    "staff": ["staff", "waiter", "waitress", "server", "manager", "receptionist", "cashier", "employee", "employees", "nurse", "chef", "team", "barista", "rude", "friendly"],
-    "price": ["price", "prices", "priced", "expensive", "cheap", "overpriced", "cost", "costs", "value", "charged", "charge", "bill", "fee", "fees", "affordable", "pricey", "money"],
-    "cleanliness": ["clean", "cleanliness", "dirty", "filthy", "hygiene", "hygienic", "smell", "smelly", "dust", "dusty", "stain", "stained", "spotless", "sanitary", "unclean", "messy", "tidy", "washroom", "toilet"],
-    "quality": ["food", "taste", "tasted", "product", "quality", "dish", "coffee", "item", "delicious", "stale", "broken", "meal", "pizza", "burger", "room", "fabric", "stitching", "packaging", "defective", "flavour", "flavor", "tasty", "bland"],
+    "service": ["service", "team", "support", "helpdesk", "resolved", "resolution", "response", "responded", "replied", "customer care", "complaint"],
+    "staff": ["staff", "people", "chef", "courteous", "waiter", "waitress", "server", "manager", "receptionist", "cashier", "employee", "employees", "nurse", "chef", "team", "barista", "rude", "friendly"],
+    "price": ["price", "overcharged", "overcharge", "too much", "prices", "priced", "expensive", "cheap", "overpriced", "cost", "costs", "value", "charged", "charge", "bill", "fee", "fees", "affordable", "pricey", "money"],
+    "cleanliness": ["clean", "unhygienic", "kitchen", "cleanliness", "dirty", "filthy", "hygiene", "hygienic", "smell", "smelly", "dust", "dusty", "stain", "stained", "spotless", "sanitary", "unclean", "messy", "tidy", "washroom", "toilet"],
+    "quality": ["food", "pasta", "soup", "ingredients", "ingredient", "cutlery", "cups", "taste", "tasted", "product", "quality", "dish", "coffee", "item", "delicious", "stale", "broken", "meal", "pizza", "burger", "room", "fabric", "stitching", "packaging", "defective", "flavour", "flavor", "tasty", "bland"],
     "wait_time": ["wait", "waited", "waiting", "slow", "slowly", "queue", "delay", "delayed", "late", "quick", "quickly", "fast", "prompt", "promptly", "hours", "minutes", "ignored"],
 }
 
@@ -18,14 +18,14 @@ POS = {
     "great", "good", "excellent", "amazing", "friendly", "polite", "helpful", "clean", "spotless", "delicious", "tasty", "fresh",
     "quick", "fast", "prompt", "promptly", "quickly", "affordable", "cheap", "reasonable", "fair", "worth", "love", "loved", "lovely", "perfect",
     "wonderful", "fantastic", "superb", "best", "attentive", "courteous", "professional", "resolved", "tidy", "hygienic", "sanitary",
-    "outstanding", "pleasant", "warm", "welcoming", "efficient", "impressed", "recommend", "cozy", "comfortable", "sturdy", "responsive",
+    "remembered", "people", "perfect", "outstanding", "pleasant", "warm", "welcoming", "efficient", "impressed", "recommend", "cozy", "comfortable", "sturdy", "responsive",
 }
 NEG = {
     "bad", "poor", "terrible", "awful", "horrible", "rude", "slow", "dirty", "filthy", "stale", "bland", "cold", "overpriced", "expensive",
     "pricey", "disgusting", "worst", "unhelpful", "ignored", "ignoring", "late", "delayed", "broken", "defective", "smelly", "stained", "dusty",
     "unclean", "messy", "unprofessional", "disappointing", "disappointed", "mediocre", "waste", "wasted", "arrogant", "careless", "useless",
     "greasy", "soggy", "burnt", "overcooked", "undercooked", "rip-off", "ripoff", "hours", "unacceptable", "dismissive", "indifferent", "lazy",
-    "crowded", "noisy", "damaged", "torn", "leaking", "refused", "pathetic", "shabby", "stinks", "stink", "scam",
+    "abusive", "racist", "harassed", "dangerous", "unsafe", "unhygienic", "mold", "mouldy", "moldy", "expired", "forever", "ages", "sick", "poisoning", "cockroach", "laughed", "disgusting", "crowded", "noisy", "damaged", "torn", "leaking", "refused", "pathetic", "shabby", "stinks", "stink", "scam",
 }
 NEGATORS = {"not", "no", "never", "n't", "wasn't", "isn't", "didn't", "don't", "hardly", "without", "barely", "nothing"}
 INTENSIFIERS = {"very", "really", "extremely", "so", "super", "incredibly", "absolutely", "totally"}
